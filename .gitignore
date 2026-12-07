@@ -1,0 +1,13 @@
+# Windows
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Segredos
+.env
+*.pem
+*.key
+*.pfx
+
+*.exe
+*.log
